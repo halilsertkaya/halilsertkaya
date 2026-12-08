@@ -39,7 +39,7 @@
 * **Studium — B.Sc. Geological Engineering**  
   Abschlussarbeit über *Geographisch Gewichtete Regression (GWR) in der Geologie* unter Einsatz von QGIS, GeoDa und MATLAB.
 * **Sprachen**  
-  Englisch (Fließend / Arbeitssprache) | Deutsch (A1 — aktiv auf dem Weg zu C1) | Türkisch (Muttersprache).
+  Englisch (Fließend / Arbeitssprache) | Deutsch (aktiv auf dem Weg zu B2) | Türkisch (Muttersprache).
 
 ---
 
