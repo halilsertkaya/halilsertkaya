@@ -18,6 +18,8 @@
 
 ### Ausgewählte Geodaten- & Web-GIS-Projekte
 
+* **[koeln-stadtbahn-georisiko-alkis](https://github.com/halilsertkaya/koeln-stadtbahn-georisiko-alkis)** 
+  *(Interaktive Web-GIS & A3-Planunterlagen)* - * Geotechnische & räumliche Risikoanalyse (DIN 4123) von **518 amtlichen ALKIS-Gebäuden** im Einflussbereich unterirdischer Stadtbahntrassen in Köln (`EPSG:25832`). Modelliert mit PostgreSQL/PostGIS, QGIS (300-DPI-Planwerk) und interaktivem Leaflet-Web-GIS.
 * **[GeoEnterprise-NRW](https://github.com/halilsertkaya/GeoEnterprise-NRW)**  
   *Enterprise-Web-GIS für Infrastrukturmonitoring (NRW / Köln)* — Entwickelt mit **OpenLayers** und **OGC-Standards** für Geodatenmanagement und Infrastrukturvisualisierung in Nordrhein-Westfalen.
 * **[koeln-park-erreichbarkeit-postgis](https://github.com/halilsertkaya/koeln-park-erreichbarkeit-postgis)**  
