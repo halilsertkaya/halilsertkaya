@@ -1,4 +1,4 @@
-# Halil Sertkaya
+# Ibrahim Halil Sertkaya
 **Geodaten- & Enterprise-IT-Spezialist | PostGIS, Web-GIS, Linux (Debian) & Informationssicherheit**  
 *B.Sc. Geological Engineering — Offiziell in Deutschland anerkannt (ZAB-Zeugnisbewertung, Bachelor-Äquivalenz)*
 
