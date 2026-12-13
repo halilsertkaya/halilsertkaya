@@ -1,6 +1,6 @@
 # Ibrahim Halil Sertkaya
 **Geodaten- & GDI-Spezialist | PostGIS, Web-GIS (OpenLayers / OGC), Linux (Debian) & Informationssicherheit**  
-*B.Sc. Geological Engineering — Offiziell in Deutschland anerkannt (ZAB-Zeugnisbewertung: Bachelor-Äquivalenz)*
+*B.Sc. Geological Engineering — Zeugnisbewertung der ZAB (entspricht einem deutschen Hochschulabschluss auf Bachelor-Ebene)*
 
 > Verbindung von **Geodatenmanagement & Ingenieur-GIS (`PostGIS`, `QGIS`, `OpenLayers`, `OGC WMS/WFS`, `EPSG:25832`, `ALKIS/ATKIS`)** mit **Enterprise-IT-Governance (`Debian Linux`, `Nginx`, `FortiGate`, `ISO 27001`, `DSGVO`)** für rechtssichere, skalierbare und praxisnahe Geodateninfrastrukturen (GDI).
 
@@ -24,7 +24,7 @@
 * **[GeoEnterprise-NRW](https://github.com/halilsertkaya/GeoEnterprise-NRW)** · [Live GDI-Client](https://halilsertkaya.github.io/GeoEnterprise-NRW/)  
   *(Nativer `EPSG:25832` OpenLayers-8-Client für GDI-NW)* — Direkte Einbindung amtlicher **OGC WMS 1.3.0**-Dienste von **Geobasis NRW** (`DOP20`-Luftbilder, `ALKIS`-Flurstücke & Gebäude) sowie des **Geologischen Dienstes NRW** (`BK50`: Versickerungseignung, Wärmeleitfähigkeit 2 m nach `VDI 4640`, Grundwassereinfluss) inkl. dynamischer `GetLegendGraphic`-Legenden.
 * **[koeln-park-erreichbarkeit-postgis](https://github.com/halilsertkaya/koeln-park-erreichbarkeit-postgis)**  
-  *(Räumliche Erreichbarkeitsanalyse Köln)* — Vollständiger **PostgreSQL/PostGIS**-Analyse-Workflow (`ST_DWithin`, `ST_Buffer`, `ST_Area`) und publikationsreifes **QGIS**-Kartenlayout zur Bewertung der fußläufigen ÖPNV-Anbindung (500 m) von 1.592 Kölner Grünflächen (`EPSG:25832`).
+  *(Räumliche ÖPNV-Erreichbarkeitsanalyse Stadtgebiet Köln · `AGS 05315000`)* — Vollständiger **PostgreSQL/PostGIS**-Analyse-Workflow (`ST_Intersection`, `ST_DWithin`, `ST_Union`, `ST_Buffer`, `ST_Area`) und 300-DPI-**QGIS**-Planlayout zur Bewertung der schienengebundenen ÖPNV-Erschließung (500 m) aller 329 Parkanlagen (2.326 ha; **83,2 % Flächenabdeckung**) innerhalb der amtlichen Stadtgrenze Köln (`EPSG:25832`).
 * **[GeoSpatial-Analytics-Dashboard](https://github.com/halilsertkaya/GeoSpatial-Analytics-Dashboard)** · [Live Dashboard](https://halilsertkaya.github.io/GeoSpatial-Analytics-Dashboard/)  
   *(Clientseitige Georisiko-Analyse NRW & Niederrheinische Bucht)* — Interaktives Web-GIS-Dashboard für Echtzeit-Umkreisabfragen (`Turf.js`) und synchronisierte Risikostatistiken (`Chart.js`) zu seismotektonischen Störungszonen, Bergbaufolgen und Hochwasserrisiken in NRW.
 * **[GeoRisk-Navigator](https://github.com/halilsertkaya/GeoRisk-Navigator)** · [Browser-Demo](https://halilsertkaya.github.io/GeoRisk-Navigator/GeoRisk-Navigator-JS/)  
@@ -40,7 +40,7 @@
 * **Netzwerk-Support-Spezialist (Hochschul-IT-Abteilung)**  
   Betrieb, Wartung und Störungsbehebung der campusweiten Netzwerkinfrastruktur.
 * **Studium — B.Sc. Geological Engineering**  
-  Offiziell durch die Zentralstelle für ausländisches Bildungswesen (**ZAB**) als deutschem Bachelor-Abschluss gleichwertig bewertet. Abschlussarbeit über *Geographisch Gewichtete Regression (GWR) in der Geologie* unter Einsatz von **QGIS**, **GeoDa** und **MATLAB**.
+  Durch die Zentralstelle für ausländisches Bildungswesen (**ZAB**) offiziell bewertet (*Zeugnisbewertung: entspricht einem deutschen Hochschulabschluss auf Bachelor-Ebene*). Abschlussarbeit über *Geographisch Gewichtete Regression (GWR) in der Geologie* unter Einsatz von **QGIS**, **GeoDa** und **MATLAB**.
 * **Sprachen**  
   Englisch (Fließend / Arbeitssprache) | Deutsch (aktiv auf dem Weg zu B2) | Türkisch (Muttersprache).
 
